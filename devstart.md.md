@@ -9,17 +9,17 @@ Make sure your container images are available for our new kubernets clusters. We
 * we have two clusters available
 
 
-# Gitlab CI
+# Gitlab
 ## Container Registry
 We don't have an openshift registry anymore, we advise you to use the gitlab registry instead.
 
-:sos: check the [gitlab-ci](#gitlab-ciyml-setup) section for help
+:sos: check the [gitlab-ci](#gitlab-ci-setup) section for help
 
 ## Gitops with Gitlab
 To pull the images from your project and to read the kubernetes manifest stored in your git application, we've created a technical user. 
 You will have to invite him to your projects (Gitlab -> Project Information -> Members -> invite -> `@tech-adorsys-kubermatic`).
 
-## `.gitlab-ci.yml` Setup
+## Gitlab CI Setup
 If you need to adapt your buildprocess or setup pipelined "Deployments" have a look at [our sample Project](https://git.adorsys.de/adorsys/devops/kubermatic-hello-world/-/blob/main/.gitlab-ci.yml)
 
 There you'll find information how to push to the gitlab registry and how to run `kustomize`, which will update your kubernetes manifest with your "latest" container image.
