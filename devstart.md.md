@@ -1,6 +1,12 @@
+This guide covers all your needs/tasks to migrate or setup a new application in our kuberentes.
+
+_All tasks marked with a :wrench: are doings for you_ 
+
 # Where to start?
 
 Make sure your container images are available for our new kubernets clusters. We provide you with a solution to pull from public registries (dockerhub/github container registry), as well as a solution to pull from our gitlab registry. (-> [Gitlab CI](#gitlab-ci))
+
+After that, you need to provide configuration for your application in kuberentes. This is done in .yaml files in a git repository and picked up by argocd from there.
 
 #### Key differences to openshift
 * different manifests (no `deploymentconfig`, `buildconfig`, `route`...)
@@ -11,23 +17,24 @@ Make sure your container images are available for our new kubernets clusters. We
 
 # Gitlab
 ## Container Registry
-We don't have an openshift registry anymore, we advise you to use the gitlab registry instead.
+We don't have an openshift registry anymore, we advise you to use the gitlab registry instead. Practically you could use any available registry you choose, but we've already pre-configured default access to the private gitlab registry. If you manage that yourself, you are free to use any other public/private registry.
 
 :sos: check the [gitlab-ci](#gitlab-ci-setup) section for help
 
 ## Gitops with Gitlab
-To pull the images from your project and to read the kubernetes manifest stored in your git application, we've created a technical user. 
-You will have to invite him to your projects (Gitlab -> Project Information -> Members -> invite -> `@tech-adorsys-kubermatic`).
+To pull the container-images from your project and to read the kubernetes manifest stored in your git application, we've created a technical user. 
+
+:wrench: You will have to invite him to your projects (Gitlab -> Project Information -> Members -> invite -> `@tech-adorsys-kubermatic`).
 
 ## Gitlab CI Setup
 If you need to adapt your buildprocess or setup pipelined "Deployments" have a look at [our sample Project](https://git.adorsys.de/adorsys/devops/kubermatic-hello-world/-/blob/main/.gitlab-ci.yml)
 
 There you'll find information how to push to the gitlab registry and how to run `kustomize`, which will update your kubernetes manifest with your "latest" container image.
 
-In the `kubernetes` Folder a our manifests, which get deployed straight to kubernetes from there.
+All the manifests reside in the `kuberentes` folder, which get deployed straight to kubernetes from there.
 
 # Openshift Resources
-We can't provide you with a full featured solution to get migrate of all your openshift objects to vanilla kubernetes.
+We can't provide you with a full featured solution to migrate of all your openshift objects to vanilla kubernetes.
 Here is a small overview what objects are not supported in kubernetes.
 
 If you're using one of the following objects, you will **have to** modify them:
