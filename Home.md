@@ -1,11 +1,15 @@
-# Project Overview
+<div align="center">
+<img src="https://github.com/adorsys/ops-kubernetes-as-an-adorsys-service/raw/35251928600b411fe094c6d373fe6d56136ff6e4/docs/imgs/logo.png" width="200">
+</div>
+
+# kaaas - Project Overview
 This wiki documents our bootstrapped kubernetes clusters (Kubernetes as an adorsys Service: *KaaaS*).
 
 If you get stuck using our documentation/cluster, you can get help in slack:
 
 🚒 [#ops](https://adorsys.slack.com/archives/C07AUDAJV)
 
-We'll provide for you:
+With this setup we'll provide for you:
 * a solution to deploy your application in kubernetes (argoCD)
 * https endpoints for the (public) access of your application
 
@@ -23,4 +27,4 @@ Before you start, you need to have the following tooling ready:
 * Kubernetes manifests to deploy with helm or kustomize
 * A Gitlab or Github Repo to these kubernetes manifests
 
-We can help you with a CI solution and everything else. But this is **not** the scope of this documentation
+We can help with a CI solution and everything else. But this is **not** the scope of this documentation
