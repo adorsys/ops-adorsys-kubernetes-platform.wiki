@@ -21,10 +21,14 @@ We don't have an openshift registry anymore, we advise you to use the gitlab reg
 
 :sos: check the [gitlab-ci](#gitlab-ci-setup) section for help
 
-## Gitops with Gitlab
-To pull the container-images from your project and to read the kubernetes manifest stored in your git application, we've created a technical user. 
+# Gitops with Gitlab
+To pull the container-images from your project and to read the kubernetes manifest stored in your git application, we've created a technical user.
+ 
+This user will access your project to commit as result of the CI process (update kustomize/helm resources). For that to work, he needs an personal access token (PAT) stored in your project.
 
 :wrench: You will have to invite him to your projects (Gitlab -> Project Information -> Members -> invite -> `@tech-adorsys-kubermatic`).
+
+:wrench: You will have to add an access token (Gitlab ->  Settings -> CI/CD -> Variables -> `CI_ACCESS_TOKEN` (the token value you've to get from us/ops/devops)
 
 ## Gitlab CI Setup
 If you need to adapt your buildprocess or setup pipelined "Deployments" have a look at [our sample Project](https://git.adorsys.de/adorsys/devops/kubermatic-hello-world/-/blob/main/.gitlab-ci.yml)
