@@ -2,8 +2,8 @@
 <img src="https://github.com/adorsys/ops-kubernetes-as-an-adorsys-service/raw/35251928600b411fe094c6d373fe6d56136ff6e4/docs/imgs/logo.png" width="200">
 </div>
 
-# kaaas - Project Overview
-This wiki documents our bootstrapped kubernetes clusters (Kubernetes as an adorsys Service: *KaaaS*).
+# akp - Project Overview
+This wiki documents the usage of our kubernetes clusters (akp - adorsys kubernetes platform).
 
 If you get stuck using our documentation/cluster, you can get help in slack:
 
@@ -28,3 +28,19 @@ Before you start, you need to have the following tooling ready:
 * A Gitlab or Github Repo to these kubernetes manifests
 
 We can help with a CI solution and everything else. But this is **not** the scope of this documentation
+
+## Ops Documentation
+### Initial Setup
+> **Note**
+>
+> This is done once(!) and here for documentation purpose only. If we switch
+> aws accounts or basic infrastructure, some tasks might be neccessary again.
+
+Terraform should run with YOUR IAM profile configured:
+```bash
+# in the root folder of this repo
+export AWS_PROFILE=new-profile
+terraform init
+terraform apply
+```
+Further information is available in #56.
