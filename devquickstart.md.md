@@ -1,8 +1,8 @@
-# Quickstart to kaaas
+# Quickstart to akp
 This documentation is just a quick step-by-step guide without any further explanation.
 
 ## Gitlab
-1. Move your containerimage to our gitlab registry
+1. Move your containerimage to the gitlab registry
 * [Example for gitlab](https://git.adorsys.de/adorsys/devops/kubermatic-hello-world/-/blob/main/.gitlab-ci.yml)
 * [Example for github](https://github.com/adorsys/ops-kaaas-helloworld/blob/main/.github/workflows/build.yml)
 
