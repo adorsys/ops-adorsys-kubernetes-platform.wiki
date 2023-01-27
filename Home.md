@@ -43,4 +43,4 @@ export AWS_PROFILE=new-profile
 terraform init
 terraform apply
 ```
-Further information is available in #56.
+Further information is available in [#56](https://github.com/adorsys/ops-adorsys-kubernetes-platform/issues/56).
