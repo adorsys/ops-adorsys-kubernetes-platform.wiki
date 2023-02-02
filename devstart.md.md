@@ -50,6 +50,6 @@ If you're using one of the following objects, you will **have to** modify them:
 Add a folder in your repository where all your `.yaml` manifests reside. There is no Openshift UI anymore with a simple button install, you will have to write/copy manifests.
 
 # Integrate with ArgoCD
-Create a ticket in Jira, write on slack or create an issue here. We'll setup an `Application` for you.
+Create a ticket in [Jira](https://adorsys.atlassian.net/jira/core/projects/AKP/board), write on slack or create an issue here. We'll setup an `Application` for you.
 
  
